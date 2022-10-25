@@ -2,7 +2,7 @@ A GraphSense **TagPack** is a data structure for packaging and sharing **attribu
 
 # What is an attribution tag?
 
-An attribution tag associates a cryptoasset addresses with any form of context information. The following example attributes a Bitcoin address to the Internet Archive, which is, according to [this source](https://archive.org/donate/cryptocurrency/), the holder of that address:
+An attribution tag associates a cryptoasset addresses with any form of context information. The following example attributes a Bitcoin address  (`1Archive1n2C579dMsAu3iC6tWzuQJz8dN`) to the [Internet Archive](https://archive.org/), which according to [this source](https://archive.org/donate/cryptocurrency/) controls that address:
 
     label: Internet Archive
     address: 1Archive1n2C579dMsAu3iC6tWzuQJz8dN
