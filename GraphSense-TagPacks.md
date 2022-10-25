@@ -1,4 +1,4 @@
-A **TagPack** is a data structure for packaging and sharing **attribution tags** in an interoperable, machine-processable format. 
+A GraphSense **TagPack** is a data structure for packaging and sharing **attribution tags** in an interoperable, machine-processable format. 
 
 # What is an attribution tag?
 
