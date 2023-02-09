@@ -208,6 +208,8 @@ As a rule-of-thumb, we consider the following generic aspects when doing the map
 One can finally end up with several address tags, which are mapped to a single cluster and carry the flat `is_cluster_definer: true`. In such cases, we select the one with the higher
 `confidence` value. In case of conflicts, address tags mappings must be revised as part of an attribution tag curation workflow.
 
+Up to the tagpack-tool release 23.01 the default value of is_cluster_definer was NULL which was confusing. From release 23.03 the default value is set to false. 
+
 # Organizing large TagPack collections
 
 TagPacks are often created and exported automatically, for instance, by some cron-triggered script. To avoid data duplication, it is possible to outsource common header fields into a separate file, which is *included* by individual TagPack files. Here is a simple example:
