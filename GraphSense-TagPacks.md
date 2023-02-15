@@ -195,20 +195,31 @@ The TagPack creator can choose an id from the list of confidence score ids avail
 
 # Mapping attribution tags to UTXO clusters
 
-An attribution tag assigned to an address could or could not apply to the entire cluster. This decision depends very much on the context of a TagPack, must be decided on an individual basis, and must be flagged using the specific field ``is_cluster_definer``, which can be ``true`` or ``false``.
+An attribution tag assigned to a single address may or may not be applicable to the entire address cluster. To signal this applicability, the field ``is_cluster_definer`` must be set to ``true`` or ``false``, respectively. GraphSense selects all address tags with `is_cluster_definer: true` as candidates for becoming the cluster's tag.
 
-As a rule-of-thumb, we consider the following generic aspects when doing the mapping.
+If a tag is applicable to the cluster depends very much on the context of the TagPacks and the cluster, and must be decided on an individual basis: i.e. after manually inspecting cluster characteristics. 
 
-  1. If an address maps to a cluster that already carries a tag with higher confidence, then the address tag does not define the cluster, i.e., `is_cluster_definer: false`.
+Thus the recommended approach for TagPack creators is: 
+* always set ``is_cluster_definer`` to false, unless you are experienced and have done the necessary cluster analysis
 
-  2. If an address maps to a cluster of size 1, then the address tag also defines the entity, i.e., `is_cluster_definer: true`
+Up to the **tagpack-tool release 23.01** the default value of ``is_cluster_definer`` was NULL, which was confusing. From release 23.03 the default value is set to **false**. 
 
-  3. If an address is not a service address (e.g., exchange) and maps to a large unknown cluster, then it might be some form of custodial wallet, ie., `is_cluster_definer: true`
 
-One can finally end up with several address tags, which are mapped to a single cluster and carry the flat `is_cluster_definer: true`. In such cases, we select the one with the higher
+## How are cluster mappings resolved?
+
+As a rule-of-thumb, the following aspects are considered when resolving address attribution tags for a cluster:
+
+  1. If an address maps to a cluster that already carries a tag with higher confidence, then the address tag does not define the cluster.
+
+  2. If an address maps to a cluster of size 1, then the address tag also defines the entity.
+
+  3. If an address is _not_ a service address (e.g. exchange) and maps to a large unknown cluster, then it might be some form of custodial wallet, i.e. `is_cluster_definer` can be set to `true`
+
+In many cases one may end up with several different address tags all of which are mapped to the same cluster and carry the flat `is_cluster_definer: true`: imagine for example different user wallets tagged as e.g. `ransomware` or ``extortion`` which are hosted by an exchange.
+In such cases, we select the one with the higher
 `confidence` value. In case of conflicts, address tags mappings must be revised as part of an attribution tag curation workflow.
 
-Up to the tagpack-tool release 23.01 the default value of is_cluster_definer was NULL which was confusing. From release 23.03 the default value is set to false. 
+
 
 # Organizing large TagPack collections
 
