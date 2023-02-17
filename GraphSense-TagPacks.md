@@ -46,60 +46,60 @@ A TagPack defines a **header** with several mandatory and optional fields and a 
 
 Please note that allowed properties are defined in the TagPack schema, which defines **mandatory** and **optional** fields for the TagPack header and body. In the above example, `label`, `address`, and `source` are mandatory properties as they describe where a certain piece of information is coming from (either in the form of a URI or a textual description).
 
-The current TagPack schema is available [here](https://github.com/graphsense/graphsense-tagpack-tool/blob/master/tagpack/conf/tagpack_schema.yaml) and looks as follows:
+The current TagPack schema is available [here](https://github.com/graphsense/graphsense-tagpack-tool/blob/09677edcb880e98134811429197b303e29f5999c/src/tagpack/conf/tagpack_schema.yaml) and looks as follows:
 
-    header:
-      title:
-        type: text
-        mandatory: true
-      creator:
-        type: text
-        mandatory: true
-      description:
-        type: text
-        mandatory: false
-      is_public:
-        type: boolean
-        mandatory: false
-      tags:
-        type: list
-        mandatory: true
-    tag:
-      label:
-        type: text
-        mandatory: true
-      source:
-        type: text
-        mandatory: true
-      currency:
-        type: text
-        mandatory: true
-      context:
-        type: text
-        mandatory: false
-      confidence:
-        type: text
-        mandatory: false
-      is_cluster_definer:
-        type: boolean
-        mandatory: false
-      created:
-        type: datetime
-        mandatory: false
-      lastmod:
-        type: datetime
-        mandatory: false
-      category:
-        type: text
-        mandatory: false
-        taxonomy: entity
-      abuse:
-        type: text
-        mandatory: false
-        taxonomy: abuse
-      address:
-        type: text
-        mandatory: true
+```
+header:
+  title:
+    type: text
+    mandatory: true
+  creator:
+    type: text
+    mandatory: true
+  description:
+    type: text
+    mandatory: false
+  is_public:
+    type: boolean
+    mandatory: false
+  tags:
+    type: list
+    mandatory: true
+tag:
+  label:
+    type: text
+    mandatory: true
+  source:
+    type: text
+    mandatory: true
+  currency:
+    type: text
+    mandatory: true
+  context:
+    type: text
+    mandatory: false
+  confidence:
+    type: text
+    mandatory: false
+  is_cluster_definer:
+    type: boolean
+    mandatory: false
+  lastmod:
+    type: datetime
+    mandatory: false
+  category:
+    type: text
+    mandatory: false
+    taxonomy: entity
+  abuse:
+    type: text
+    mandatory: false
+    taxonomy: abuse
+  address:
+    type: text
+    mandatory: true
+```
+
 
 The `source` should provide a backlink to the websource where the tag information originates, e.g. https://archive.org/donate/cryptocurrency/.  If no backlink is to be provided (e.g. for private TagPacks), the field can contain other informative text (e.g., Manual transaction).
 
