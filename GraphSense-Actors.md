@@ -55,7 +55,7 @@ Mandatory fields are a unique id, a label string, a URI and the date of last mod
   	uri: binance.com
   	lastmod: '2023-02-17'
   	
-It is also mandatory to list applicable categories from the respective taxonomies:
+It is also mandatory to list applicable categories from the respective [taxonomies](https://github.com/graphsense/graphsense-tagpacks/wiki/GraphSense-TagPacks#using-concepts-from-public-taxonomies):
   	
   	categories:
   	- organization
