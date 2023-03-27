@@ -30,7 +30,7 @@ Here is a minimal TagPack example containing two attribution tags with mandatory
 
 TagPacks can be stored and managed using any public or private storage system. It is recommended to use some Git-Service, because this enables version control and fine-grained recording of modifications, thus full provenance. This is important for [safeguarding the evidential value of forensic cryptocurrency investigations][safeguarding-paper].
 
-TagPacks can be shared among users and forensic tool providers using any communication channel (e.g., email).
+TagPacks can be shared among users and forensic tool providers using any communication channel (e.g. via email).
 
 Here is a collection of [public, collaboratively collected TagPacks][gs-tagpacks].
 
