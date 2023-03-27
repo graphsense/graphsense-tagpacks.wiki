@@ -6,7 +6,12 @@ Since GraphSense version 23.03, Actors are supported as first-class entity. This
 
 # Adding Actors to TagPacks
 
-TagPack providers can extend tag information by providing an optional ``actor`` field, either in the header
+TagPack providers can extend tag information by providing an optional ``actor`` field.
+
+Values for the ``actor`` field can be chosen from the **publicly available ActorPack**. Additional Actors can be defined in (private) ActorPacks, if desired.
+
+
+The ``actor`` field is added either in the header
 
 	title: Tornado.cash
 	creator: GraphSense Core Team
@@ -28,7 +33,6 @@ or for individual tags:
   	actor: huobi
 	
 	
-Tagpack providers can choose Actors from the **publicly available ActorPack**. Additional Actors can be defined in (private) ActorPacks, if desired.
 
 
 # ActorPack
