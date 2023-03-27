@@ -94,7 +94,7 @@ Jurisdiction countries are defined in a list of ISO 3166 country codes:
   	- ZA
 
 
-The ``context`` field serves as de-facto notepad where any additional information can be collected:
+The ``context`` field serves as de-facto notepad where any additional information can be collected, for example the context below collects meta data for the actor binance:
 
   	context:
     	uris:
@@ -139,6 +139,8 @@ The ``context`` field serves as de-facto notepad where any additional informatio
     	twitter_handle: BinanceUS,binance,binancezh
     	legal_name: Binance Holdings Limited
     	active: true
+
+Although the context serves as a free form field to collect arbitrary context data, the tagpack tool expects a certain structure for a couple of reserved keys. We refer to the schema definition file for actor packs for the current list of reserved keys [actorpack-schema](https://github.com/graphsense/graphsense-tagpack-tool/blob/master/src/tagpack/conf/actorpack_schema.yaml)
     	
 ## Promoting fields to header level    	
 
@@ -160,7 +162,7 @@ Fields can also be promoted to header level if suitable, to avoid duplicate fiel
 	- id: defendant_r
   	label: Defendant RR    	
     		
-Although the context serves as a free form field to collect arbitrary context data, the tagpack tool expects a certain structure for a couple of reserved keys. We refer to the schema definition file for actor packs for the current list of reserved keys [actorpack-schema](https://github.com/graphsense/graphsense-tagpack-tool/blob/master/src/tagpack/conf/actorpack_schema.yaml)
+
    	
 # Actorpack validation and insert
 
