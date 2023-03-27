@@ -2,7 +2,7 @@
 
 In many cases, [GraphSense-TagPacks](GraphSense-TagPacks) can be linked to a well-defined real-world actor, e.g. an exchange like Binance. 
 
-Since GraphSense version 23.03, Actors are supported as first-class entity. This elevates the investigative power of GraphSense: the ability to follow financial flows is now complemented by being able to follow the activities of particular **Actors** to gain additional insights.  
+Since GraphSense version 23.03, Actors are supported as _first-class entity_. This elevates the investigative power of GraphSense: the ability to follow financial flows is now complemented by being able to follow the activities of well-defined **Actors** to gain additional insights.  
 
 # Adding Actors to TagPacks
 
