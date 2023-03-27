@@ -160,7 +160,8 @@ Fields can also be promoted to header level if suitable, to avoid duplicate fiel
 	- id: defendant_r
   	label: Defendant RR    	
     		
-    	
+Although the context serves as a free form field to collect arbitrary context data, the tagpack tool expects a certain structure for a couple of reserved keys. We refer to the schema definition file for actor packs for the current list of reserved keys [actorpack-schema](https://github.com/graphsense/graphsense-tagpack-tool/blob/master/src/tagpack/conf/actorpack_schema.yaml)
+   	
 # Actorpack validation and insert
 
 The [graphsense-tagpack-tool](https://github.com/graphsense/graphsense-tagpack-tool) provides support for validation and insertion of ActorPacks into a TagStore.
