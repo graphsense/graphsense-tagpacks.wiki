@@ -223,7 +223,13 @@ In such cases, we select the one with the higher
 
 # Organizing large TagPack collections
 
-TagPacks are often created and exported automatically, for instance, by some cron-triggered script. To avoid data duplication, it is possible to outsource common header fields into a separate file, which is *included* by individual TagPack files. Here is a simple example:
+## Large TagPack files
+
+TagPacks are based on the YAML data-serialisation format. YAML has many advantages in comparison to other data-formats, like well-defined data-type handling and good readability. Unfortunately, it also comes with some downsides. Processing large YAML files can be very slow and even lead to resource exhaustion errors while parsing them (out of memory). To avoid situations like that, we recommend keeping the files small (< 200mb), by partitioning the files e.g. on actor or collection-time.
+
+## File Includes
+
+TagPacks are often created and exported automatically, for instance, by some cron-triggered script. To avoid data duplication, it is possible to outsource common header fields into a separate file, which is *included* by individual TagPack files. Here is a simple example directory structure:
 
     home
         user
@@ -264,6 +270,7 @@ The tagpack tool resolves the header file as follows: starting from the director
 
 For the directories structure example given above, starting with `/home/user/tagpack_provider/2021/01`
 the header file is detected in `/home/user/tagpack_provider/`
+
     
 # TagPack Repository Configuration
 
