@@ -59,9 +59,6 @@ header:
   description:
     type: text
     mandatory: false
-  is_public:
-    type: boolean
-    mandatory: false
   tags:
     type: list
     mandatory: true
