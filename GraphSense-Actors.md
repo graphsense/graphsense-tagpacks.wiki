@@ -8,7 +8,7 @@ Since GraphSense version 23.03, Actors are supported as _first-class entity_. Th
 
 TagPack providers can extend tag information by providing an optional ``actor`` field.
 
-Values for the ``actor`` field can be chosen from the **publicly available ActorPack**. Additional Actors can be defined in (private) ActorPacks, if desired.
+Values for the ``actor`` field can be chosen from the **publicly available [ActorPack](https://github.com/graphsense/graphsense-tagpacks/blob/master/actors/graphsense.actorpack.yaml)**. Additional Actors can be defined in (private) ActorPacks, if desired.
 
 
 The ``actor`` field is added either in the header
