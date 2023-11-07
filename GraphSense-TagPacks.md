@@ -287,7 +287,9 @@ Currently having a single remote is supported.
 
 ## Taxonomy configuration
 
-Each TagPack repository must have a file `config.yaml`, which defines pointers to used taxonomies.
+For most use cases it is recommended to rely on the standard taxonomies included in the [GraphSense tagpack tool][gs-tool-taxonomies].
+
+If required however, a TagPack repository can include a custom file called `config.yaml` which defines explicit pointers to the taxonomies the tagpacks are build upon, e.g.
 
     taxonomies:
       entity: https://graphsense.github.io/DW-VA-Taxonomy/assets/data/entities.csv
@@ -301,3 +303,4 @@ Each TagPack repository must have a file `config.yaml`, which defines pointers t
 [tagpack-tool]: https://github.com/graphsense/graphsense-tagpack-tool
 [yaml]: https://yaml.org/
 [safeguarding-paper]: https://www.sciencedirect.com/science/article/pii/S1742287619302567
+[gs-tool-taxonomies]: https://github.com/graphsense/graphsense-tagpack-tool#create-and-display-a-configuration-file-that-defines-which-taxonomies-to-use
