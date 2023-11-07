@@ -102,7 +102,7 @@ The `source` should provide a backlink to the websource where the tag informatio
 
 For `currency`, use the corresponding currency codes such as: `BCH, BTC, ETH, LTC, ZEC`.
 
-For `confidence` values read on [below](#attribution-tag-confidence-score).
+For `confidence` values read on [below](#confidence-score).
 
 The `context` property contains any additional information associated with the tag, in JSON format, e.g.
 
@@ -186,7 +186,7 @@ e.g. using `ico_wallet` should be preferred over `wallet_service`.
 
 Attribution tags originate from distinct sources, which have various confidence levels. E.g., Bitcoin addresses retrieved via a Web crawl are less trustworthy than a Bitcoin address with proven private key ownership. 
 
-The TagPack creator can choose an id from the list of confidence score ids available [here](https://github.com/graphsense/graphsense-tagpack-tool/blob/develop/tagpack/db/confidence.csv), e.g. 
+The TagPack creator can choose an id from the list of confidence score ids available [here](https://github.com/graphsense/graphsense-tagpack-tool/blob/master/src/tagpack/db/confidence.csv), e.g. 
     
     confidence: ownership
 
